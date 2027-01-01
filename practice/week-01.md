@@ -257,7 +257,7 @@ if( logical statement )
 {  code that only executes if TRUE }
 ```
 
-It's important to note that the logical statement must return a SINGLE T/F value. If you use a logical vector as the argument in the IF condition then it will use the first T/F values in the vector and ignore the rest (which is problematic in many instances). 
+It's important to note that the logical statement must return a SINGLE T/F value. If you use a logical vector with more than one value as the argument in the IF condition then R stops with the error "the condition has length > 1" (before R 4.2.0 it used the first T/F value in the vector and ignored the rest). 
 
 The logical **EQUALS** operator **==** compares elements in two vectors in order. It will return the same number of T/F as length(x). 
 
