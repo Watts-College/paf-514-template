@@ -257,7 +257,7 @@ if( logical statement )
 {  code that only executes if TRUE }
 ```
 
-It's important to note that the logical statement must return a SINGLE T/F value. If you use a logical vector as the argument in the IF condition then it will use the first T/F values in the vector and ignore the rest (which is problematic in many instances). 
+It's important to note that the logical statement must return a SINGLE T/F value. If you use a logical vector with more than one value as the argument in the IF condition then R stops with the error "the condition has length > 1" (before R 4.2.0 it used the first T/F value in the vector and ignored the rest). 
 
 The logical **EQUALS** operator **==** compares elements in two vectors in order. It will return the same number of T/F as length(x). 
 
@@ -467,7 +467,7 @@ A numeric vector is a generic category for vectors of numbers, but computers hav
   
 **The word bit is short for "binary digit", the smallest unit of storage in a computer and the fundamental building block of mathematics and code in computer science**. A bit is a single position in memory that can be in one of two states - either 1 (on) or 0 (off). All data in computers is encoded using bits. 
 
-Try out binary number conversion to see an example of how it works: [Numeric to Binary Converter](https://www.rapidtables.com/convert/number/decimal-to-binary.html)  
+Try out binary number conversion to see an example of how it works: [Numeric to Binary Converter](https://www.rapidtables.com/convert/number/decimal-to-binary.html). The [Aarrange Decimal to Binary converter](https://aarrange.com/decimal-to-binary) also shows the steps, for example how 10 becomes 1010.  
   
 How many different integer values can we represent with 4 bytes of memory then? 
   
