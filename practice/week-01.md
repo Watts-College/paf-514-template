@@ -467,7 +467,7 @@ A numeric vector is a generic category for vectors of numbers, but computers hav
   
 **The word bit is short for "binary digit", the smallest unit of storage in a computer and the fundamental building block of mathematics and code in computer science**. A bit is a single position in memory that can be in one of two states - either 1 (on) or 0 (off). All data in computers is encoded using bits. 
 
-Try out binary number conversion to see an example of how it works: [Numeric to Binary Converter](https://www.rapidtables.com/convert/number/decimal-to-binary.html)  
+Try out binary number conversion to see an example of how it works: [Numeric to Binary Converter](https://www.rapidtables.com/convert/number/decimal-to-binary.html). The [Aarrange Decimal to Binary converter](https://aarrange.com/decimal-to-binary) also shows the steps, for example how 10 becomes 1010.  
   
 How many different integer values can we represent with 4 bytes of memory then? 
   
